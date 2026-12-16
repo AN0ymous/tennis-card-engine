@@ -15270,6 +15270,11 @@
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
+  "v1|117570445690|0": {
+    "verdict": "reject",
+    "reason": "listing says Soccer, not tennis",
+    "judge": 3
+  },
   "v1|117570510815|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -15348,6 +15353,31 @@
   "v1|117570620687|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|117570731716|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|117570986094|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|117571010028|0": {
+    "verdict": "reject",
+    "reason": "50/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|117571107286|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|117571341904|0": {
+    "verdict": "reject",
+    "reason": "30/50 is neither the first nor the last of its run",
     "judge": 3
   },
   "v1|123344658069|0": {
@@ -73372,6 +73402,11 @@
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
+  "v1|128253297408|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
   "v1|128253399664|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -73450,6 +73485,56 @@
   "v1|128253792348|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|128253844104|0": {
+    "verdict": "reject",
+    "reason": "18/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|128253846083|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|128254073886|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|128254593189|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|128254672264|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|128254685606|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|128254876456|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|128254884554|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|128255162149|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|128255168441|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
     "judge": 3
   },
   "v1|130446673551|0": {
@@ -90849,6 +90934,86 @@
   "v1|138011010763|0": {
     "verdict": "reject",
     "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138011155650|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|138011157465|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|138011170587|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|138011170589|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|138011170590|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|138011170591|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|138011316310|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|138011319440|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|138011337758|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138012083119|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138012090752|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138012092742|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138012095148|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138012127979|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138012134098|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|138012143226|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
   "v1|141934733512|0": {
@@ -111619,6 +111784,92 @@
   "v1|147731404753|0": {
     "verdict": "reject",
     "reason": "54/65 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|147731562810|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|147731574760|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|147731585427|0": {
+    "verdict": "reject",
+    "reason": "17/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|147731623002|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|147731630163|0": {
+    "verdict": "reject",
+    "reason": "3/5 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|147731635371|0": "match",
+  "v1|147731830560|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|147732319194|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732323938|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732334555|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732347150|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732351673|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732355606|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732359197|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732360886|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732368020|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|147732386525|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|147732386567|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
     "judge": 3
   },
   "v1|152502753605|0": {
@@ -149354,6 +149605,167 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|168930224018|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930247637|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930273745|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930282462|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930291326|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930293062|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930302897|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930316622|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930317860|0": {
+    "verdict": "reject",
+    "reason": "15/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|168930329221|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930341236|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930371588|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168930378359|0": {
+    "verdict": "reject",
+    "reason": "3/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|168930408409|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|168930408449|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|168930539839|0": {
+    "verdict": "reject",
+    "reason": "5/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|168931114603|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|168931164181|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931178115|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931182797|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931184507|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931194220|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931199154|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931200650|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931221321|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931224740|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931229140|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931241181|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931299976|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931392889|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931394541|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931396354|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|168931505258|0": "match",
   "v1|173880100026|0": "reject",
   "v1|173880100031|0": "reject",
   "v1|174236896323|0": "reject",
@@ -183003,6 +183415,131 @@
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
+  "v1|198871893233|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|198872734171|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|198872755070|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198872804981|0": {
+    "verdict": "reject",
+    "reason": "118/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872807755|0": {
+    "verdict": "reject",
+    "reason": "55/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872809621|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|198872824352|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|198872924100|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|198872962781|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|198872964878|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|198872971772|0": {
+    "verdict": "reject",
+    "reason": "11/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872973999|0": {
+    "verdict": "reject",
+    "reason": "27/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872975557|0": {
+    "verdict": "reject",
+    "reason": "72/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872977820|0": {
+    "verdict": "reject",
+    "reason": "42/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872979943|0": {
+    "verdict": "reject",
+    "reason": "121/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872980535|0": {
+    "verdict": "reject",
+    "reason": "9/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198872982921|0": {
+    "verdict": "reject",
+    "reason": "171/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|198873021507|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198873031005|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198873044481|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198873061748|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198873066516|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198873068254|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198873082643|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|198873207738|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|202990110131|503177831147": {
     "verdict": "reject",
     "reason": "title says football, not tennis",
@@ -203450,6 +203987,106 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|206772541347|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|206772562439|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|206772562502|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|206772562503|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|206772562504|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|206772562529|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|206772573170|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206772579430|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|206772581452|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206772583327|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206772598180|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|206772599760|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|206772609067|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206772610170|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206772611978|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|206772612687|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206772613363|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206773110827|0": {
+    "verdict": "reject",
+    "reason": "48/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|206773697889|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|206773701011|0": {
+    "verdict": "reject",
+    "reason": "3/5 is neither the first nor the last of its run",
+    "judge": 3
+  },
   "v1|223486259982|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -221204,6 +221841,11 @@
     "reason": "24/50 is neither the first nor the last of its run",
     "judge": 3
   },
+  "v1|227663956436|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|227663958074|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -221347,6 +221989,141 @@
   "v1|227664129483|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|227664129791|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|227664134214|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664136255|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664137828|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664140865|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664143511|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664283678|0": {
+    "verdict": "reject",
+    "reason": "blocked set: The NetPro Trading Card Company glossy",
+    "judge": 3
+  },
+  "v1|227664296041|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664303549|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664309638|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664316355|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|227664320748|0": {
+    "verdict": "reject",
+    "reason": "3/5 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|227664324338|0": {
+    "verdict": "reject",
+    "reason": "4/5 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|227664327512|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|227664330099|0": {
+    "verdict": "reject",
+    "reason": "12/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|227664332757|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|227664335396|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|227664336579|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|227664336766|0": {
+    "verdict": "reject",
+    "reason": "65/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|227664339293|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|227664340607|0": {
+    "verdict": "reject",
+    "reason": "8/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|227664344282|0": {
+    "verdict": "reject",
+    "reason": "4/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|227664349742|0": {
+    "verdict": "reject",
+    "reason": "8/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|227664450492|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|227664839983|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|227664974676|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|227664982504|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
     "judge": 3
   },
   "v1|233807725021|0": "reject",
@@ -372422,6 +373199,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982034|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982037|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -372437,6 +373219,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982040|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982041|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -372447,12 +373234,37 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982043|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982044|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982045|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982046|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982047|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982048|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982049|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372463,6 +373275,11 @@
     "judge": 3
   },
   "v1|237250982051|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982052|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372488,6 +373305,11 @@
     "judge": 3
   },
   "v1|237250982057|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982058|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372547,6 +373369,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982070|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982071|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -372562,7 +373389,17 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982075|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982076|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982077|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372612,6 +373449,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982087|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982088|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -372623,6 +373465,11 @@
     "judge": 3
   },
   "v1|237250982090|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982091|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372647,7 +373494,22 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982096|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982097|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982098|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982099|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372692,6 +373554,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982108|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982109|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -372708,6 +373575,11 @@
     "judge": 3
   },
   "v1|237250982113|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982114|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372737,12 +373609,22 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982120|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982121|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
   "v1|237250982122|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982123|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372762,12 +373644,22 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982127|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982128|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
   "v1|237250982130|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982131|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372812,6 +373704,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982140|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982141|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -372833,6 +373730,11 @@
     "judge": 3
   },
   "v1|237250982145|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982146|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372932,12 +373834,27 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982166|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982167|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982168|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982169|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982170|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -372953,6 +373870,11 @@
     "judge": 3
   },
   "v1|237250982173|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982174|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -373112,6 +374034,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|237250982206|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|237250982207|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -373143,6 +374070,11 @@
     "judge": 3
   },
   "v1|237250982213|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237250982214|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -373550,6 +374482,118 @@
   "v1|237251237320|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|237251358609|0": {
+    "verdict": "reject",
+    "reason": "title says basketball, not tennis",
+    "judge": 3
+  },
+  "v1|237251361615|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|237251379779|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237251392006|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|237251392025|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|237251474577|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237251534506|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|237251675771|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|237252175843|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|237252398222|0": {
+    "verdict": "reject",
+    "reason": "27/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|237252398227|0": {
+    "verdict": "reject",
+    "reason": "55/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|237252398236|0": {
+    "verdict": "reject",
+    "reason": "38/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|237252440960|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|237252471460|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|237252546116|0": "match",
+  "v1|237252547792|0": "match",
+  "v1|237252695045|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|237252698745|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|237252703256|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|237252811841|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237252811849|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237252811852|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237252811855|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|237252811860|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
     "judge": 3
   },
   "v1|254597341734|0": "reject",
@@ -494358,6 +495402,21 @@
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
+  "v1|257899685746|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|257899692278|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|257899693430|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
   "v1|257899729616|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -494867,6 +495926,126 @@
   "v1|257900012452|0": {
     "verdict": "reject",
     "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|257900033476|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|257900047240|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|257900052234|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|257900052235|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|257900070835|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|257900072042|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|257900073514|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|257900075127|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|257900077264|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|257900080279|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|257900081738|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|257900134453|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|257900138182|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|257900179371|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|257900240378|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|257900558345|0": {
+    "verdict": "reject",
+    "reason": "23/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|257900561905|0": {
+    "verdict": "reject",
+    "reason": "68/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|257900561907|0": {
+    "verdict": "reject",
+    "reason": "4/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|257900567112|0": {
+    "verdict": "reject",
+    "reason": "90/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|257900591042|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|257900602257|0": {
+    "verdict": "reject",
+    "reason": "30/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|257900639965|0": {
+    "verdict": "reject",
+    "reason": "5/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|257900666816|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|257900682245|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
   "v1|264974187839|0": {
@@ -505678,6 +506857,31 @@
   "v1|267873693175|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|267873819363|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|267873823058|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|267874108234|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|267874225359|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|267874311292|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
     "judge": 3
   },
   "v1|273146400080|0": {
@@ -529868,6 +531072,162 @@
     "judge": 3
   },
   "v1|287800969302|0": "match",
+  "v1|287801050234|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|287801075007|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|287801113798|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801193089|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|287801193113|0": "match",
+  "v1|287801193148|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801193156|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801193169|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801193172|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801193181|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|287801193216|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801209436|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|287801262609|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287801263712|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287801267708|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287801535566|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287801652091|0": {
+    "verdict": "reject",
+    "reason": "title says basketball, not tennis",
+    "judge": 3
+  },
+  "v1|287801659230|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801659313|0": {
+    "verdict": "reject",
+    "reason": "96/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|287801659322|0": {
+    "verdict": "reject",
+    "reason": "30/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|287801659328|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801659397|0": {
+    "verdict": "reject",
+    "reason": "64/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|287801659415|0": {
+    "verdict": "reject",
+    "reason": "235/275 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|287801670325|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801670402|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801679809|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|287801897725|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287801918376|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287801927019|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287801934124|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|287802038252|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|287802044004|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|293064116617|0": "reject",
   "v1|293170208180|0": "reject",
   "v1|293202842357|0": "reject",
@@ -560833,6 +562193,26 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|307329298879|0": {
+    "verdict": "reject",
+    "reason": "listing says Wrestling, not tennis",
+    "judge": 3
+  },
+  "v1|307329298943|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|307329298944|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|307329298946|0": {
+    "verdict": "reject",
+    "reason": "title says wrestling, not tennis",
+    "judge": 3
+  },
   "v1|307330267917|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -561842,6 +563222,45 @@
   "v1|307337639231|0": {
     "verdict": "reject",
     "reason": "listing says Wrestling, not tennis",
+    "judge": 3
+  },
+  "v1|307337667748|0": {
+    "verdict": "reject",
+    "reason": "5/399 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|307337681312|0": "match",
+  "v1|307337683241|0": "match",
+  "v1|307337689012|0": "match",
+  "v1|307337732370|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|307337894925|0": "match",
+  "v1|307338491323|0": {
+    "verdict": "reject",
+    "reason": "17/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|307338594707|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|307338597254|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|307338737029|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|307338763184|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
     "judge": 3
   },
   "v1|313200685949|0": {
@@ -584241,6 +585660,21 @@
     "reason": "title says baseball, not tennis",
     "judge": 3
   },
+  "v1|327510433404|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327510434629|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327510439780|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
   "v1|327510475273|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
@@ -584289,6 +585723,147 @@
   "v1|327510535561|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327510977082|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|327510977103|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|327511281772|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|327511488385|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511499562|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511504514|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511511634|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511513102|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511515174|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511516484|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511519271|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511526914|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511528098|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511532727|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511568417|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511568418|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511568419|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511568420|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511571959|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511571974|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511572296|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511572297|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511572299|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511572300|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511572301|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511572302|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|327511653835|0": "match",
+  "v1|327511667875|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|327511673920|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
     "judge": 3
   },
   "v1|333556324968|0": "reject",
@@ -704319,6 +705894,16 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|336942493820|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|336942493938|0": {
+    "verdict": "reject",
+    "reason": "4/5 is neither the first nor the last of its run",
+    "judge": 3
+  },
   "v1|336942588918|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -704702,6 +706287,331 @@
   "v1|336944174768|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336944281557|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|336944287658|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|336944345270|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|336944368661|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336944376974|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336944376978|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336944434161|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336944584562|0": {
+    "verdict": "reject",
+    "reason": "170/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|336944889084|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336944892910|0": {
+    "verdict": "reject",
+    "reason": "85/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|336944895512|0": {
+    "verdict": "reject",
+    "reason": "49/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|336944905906|0": {
+    "verdict": "reject",
+    "reason": "39/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|336945007894|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945007906|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945015019|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|336945048903|0": {
+    "verdict": "reject",
+    "reason": "set/title doesn't confirm ['topps chrome', 'graphite', 'royalty', 'topps now']",
+    "judge": 3
+  },
+  "v1|336945055735|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061054|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061082|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061084|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061085|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061087|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061088|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061089|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061091|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061092|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061094|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061095|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061096|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061097|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061098|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061099|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061101|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061102|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061104|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061106|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061108|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061115|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061141|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061144|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061152|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061154|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061155|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061156|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061157|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061158|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061160|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061161|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061163|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061165|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061167|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061168|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061170|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945061181|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061186|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061191|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061192|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061193|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061194|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061199|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061200|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945061206|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|336945062366|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|336945126763|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|336945132101|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
     "judge": 3
   },
   "v1|353269329544|0": "reject",
@@ -728010,6 +729920,41 @@
   "v1|366885001962|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|366885105584|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|366885160049|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|366885185871|0": {
+    "verdict": "reject",
+    "reason": "8/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|366886539427|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|366886545191|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|366886548143|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|366886686513|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
     "judge": 3
   },
   "v1|372208715535|0": {
@@ -793859,6 +795804,231 @@
     "reason": "10/50 is neither the first nor the last of its run",
     "judge": 3
   },
+  "v1|377737236420|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|377737242314|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|377737245136|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|377737278934|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737373900|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737373956|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374000|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374066|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374111|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374152|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374219|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374286|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374397|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737374496|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737374611|0": {
+    "verdict": "reject",
+    "reason": "54/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|377737374718|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737375112|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737441755|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737481877|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737489811|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737497502|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737512340|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377737550649|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737560257|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737575427|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737583025|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737587908|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377737931981|0": {
+    "verdict": "reject",
+    "reason": "listing says Mixed Martial Arts (MMA), not tennis",
+    "judge": 3
+  },
+  "v1|377738137837|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738141129|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738145515|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738153161|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738162403|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738168794|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738172504|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738397000|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377738403521|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|377738602356|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738785739|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377738805080|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|377738814880|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|377739052179|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377739058233|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|377739087666|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|377739170145|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|381338553871|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
@@ -832704,6 +834874,11 @@
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
+  "v1|407423017459|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|407423018920|0": {
     "verdict": "reject",
     "reason": "title says UFC, not tennis",
@@ -833042,6 +835217,11 @@
     "judge": 3
   },
   "v1|407427218397|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|407427251258|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
@@ -834517,6 +836697,367 @@
   "v1|407436516942|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|407436564670|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|407436660907|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|407436666331|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|407436787223|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|407436804846|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|407436851591|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|407437170288|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|407437198220|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|407437305602|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|407437668807|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692431|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692433|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692436|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692437|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692439|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692442|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692443|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692444|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692445|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692448|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692449|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692450|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692456|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692457|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692460|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692461|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692462|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692463|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692465|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692469|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692475|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692478|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692482|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692483|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692484|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692486|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692489|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692494|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692496|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692497|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692498|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692499|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692500|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692501|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692502|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692503|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692504|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692505|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692506|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692508|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692509|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692511|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692512|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692513|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692514|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692515|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692516|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692517|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692518|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692519|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692520|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692521|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692522|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692524|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692525|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692526|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437692528|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437734375|0": "match",
+  "v1|407437865460|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|407437886038|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|407437973915|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437981068|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|407437985860|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
     "judge": 3
   },
   "v1|800001755687|0": {
@@ -864420,6 +866961,11 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|801023326595|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
   "v1|801023335688|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
@@ -866326,6 +868872,163 @@
   "v1|801047893647|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|801048166706|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|801048168390|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|801048171089|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|801048244147|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|801048564181|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|801048796432|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801048849616|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801048857142|0": {
+    "verdict": "filtered",
+    "rules": "3c755f086561e28c",
+    "reason": "1/6784: print run not under the ceiling of 500"
+  },
+  "v1|801048866884|0": {
+    "verdict": "filtered",
+    "rules": "3c755f086561e28c",
+    "reason": "1/1733: print run not under the ceiling of 500"
+  },
+  "v1|801049145680|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049602541|0": {
+    "verdict": "reject",
+    "reason": "listing says Soccer, not tennis",
+    "judge": 3
+  },
+  "v1|801049633128|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049633130|0": "match",
+  "v1|801049633158|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049633163|0": "match",
+  "v1|801049648748|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049866004|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049866899|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049867418|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049868557|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049869674|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049870941|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049873611|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049875664|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049876114|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049876212|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049876224|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049876651|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|801049877338|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049877910|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049879134|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801049904533|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|801050319321|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
     "judge": 3
   },
   "v1|820001528073|0": "reject",
@@ -890136,6 +892839,698 @@
   "v1|820487118681|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820487188304|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820487196767|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820487196878|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820487196881|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820487196886|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820487200914|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820487236953|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820487711977|0": {
+    "verdict": "reject",
+    "reason": "65/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487711982|0": {
+    "verdict": "reject",
+    "reason": "63/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487711992|0": {
+    "verdict": "reject",
+    "reason": "22/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487711993|0": {
+    "verdict": "reject",
+    "reason": "17/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712010|0": {
+    "verdict": "reject",
+    "reason": "6/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712013|0": {
+    "verdict": "reject",
+    "reason": "24/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712014|0": {
+    "verdict": "reject",
+    "reason": "14/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712015|0": {
+    "verdict": "reject",
+    "reason": "73/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712016|0": {
+    "verdict": "reject",
+    "reason": "90/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712028|0": {
+    "verdict": "reject",
+    "reason": "24/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712034|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820487712040|0": {
+    "verdict": "reject",
+    "reason": "61/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712042|0": {
+    "verdict": "reject",
+    "reason": "55/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712043|0": {
+    "verdict": "reject",
+    "reason": "30/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712049|0": {
+    "verdict": "reject",
+    "reason": "80/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712054|0": {
+    "verdict": "reject",
+    "reason": "37/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712079|0": {
+    "verdict": "reject",
+    "reason": "76/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712088|0": {
+    "verdict": "reject",
+    "reason": "15/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712092|0": {
+    "verdict": "reject",
+    "reason": "57/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712094|0": {
+    "verdict": "reject",
+    "reason": "32/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712103|0": {
+    "verdict": "reject",
+    "reason": "71/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712107|0": {
+    "verdict": "reject",
+    "reason": "24/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712115|0": {
+    "verdict": "reject",
+    "reason": "11/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712117|0": {
+    "verdict": "reject",
+    "reason": "30/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712121|0": {
+    "verdict": "reject",
+    "reason": "22/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820487712125|0": {
+    "verdict": "reject",
+    "reason": "38/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224358|0": {
+    "verdict": "reject",
+    "reason": "49/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224384|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224409|0": {
+    "verdict": "reject",
+    "reason": "193/275 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224421|0": {
+    "verdict": "reject",
+    "reason": "15/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224423|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488224434|0": {
+    "verdict": "reject",
+    "reason": "58/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224437|0": {
+    "verdict": "reject",
+    "reason": "169/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224439|0": {
+    "verdict": "reject",
+    "reason": "85/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224440|0": {
+    "verdict": "reject",
+    "reason": "169/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224441|0": {
+    "verdict": "reject",
+    "reason": "9/25 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224450|0": {
+    "verdict": "reject",
+    "reason": "144/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224451|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224452|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224453|0": {
+    "verdict": "reject",
+    "reason": "26/275 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224454|0": {
+    "verdict": "reject",
+    "reason": "139/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224455|0": {
+    "verdict": "reject",
+    "reason": "116/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224457|0": {
+    "verdict": "reject",
+    "reason": "39/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224459|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224460|0": {
+    "verdict": "reject",
+    "reason": "36/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224464|0": {
+    "verdict": "reject",
+    "reason": "17/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224465|0": {
+    "verdict": "reject",
+    "reason": "44/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224467|0": {
+    "verdict": "reject",
+    "reason": "87/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224469|0": {
+    "verdict": "reject",
+    "reason": "19/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224471|0": {
+    "verdict": "reject",
+    "reason": "88/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224473|0": {
+    "verdict": "reject",
+    "reason": "35/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224475|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224490|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224491|0": {
+    "verdict": "reject",
+    "reason": "47/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224494|0": "match",
+  "v1|820488224498|0": {
+    "verdict": "reject",
+    "reason": "30/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224504|0": {
+    "verdict": "reject",
+    "reason": "248/275 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224506|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488224507|0": {
+    "verdict": "reject",
+    "reason": "9/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224508|0": {
+    "verdict": "reject",
+    "reason": "47/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224512|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224514|0": {
+    "verdict": "reject",
+    "reason": "5/75 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224515|0": {
+    "verdict": "reject",
+    "reason": "103/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224517|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488224518|0": {
+    "verdict": "reject",
+    "reason": "11/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224522|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224525|0": "match",
+  "v1|820488224526|0": {
+    "verdict": "reject",
+    "reason": "20/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224531|0": {
+    "verdict": "reject",
+    "reason": "272/275 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224532|0": {
+    "verdict": "reject",
+    "reason": "51/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224536|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224541|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488224543|0": {
+    "verdict": "reject",
+    "reason": "69/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224548|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224551|0": {
+    "verdict": "reject",
+    "reason": "228/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224556|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488224558|0": {
+    "verdict": "reject",
+    "reason": "47/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224563|0": {
+    "verdict": "reject",
+    "reason": "47/275 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224566|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488224567|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224569|0": {
+    "verdict": "reject",
+    "reason": "118/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224572|0": {
+    "verdict": "reject",
+    "reason": "25/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224573|0": {
+    "verdict": "reject",
+    "reason": "132/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224578|0": {
+    "verdict": "reject",
+    "reason": "80/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224579|0": {
+    "verdict": "reject",
+    "reason": "228/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224581|0": {
+    "verdict": "reject",
+    "reason": "18/50 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224584|0": {
+    "verdict": "reject",
+    "reason": "22/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224585|0": {
+    "verdict": "reject",
+    "reason": "15/150 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224586|0": {
+    "verdict": "reject",
+    "reason": "21/250 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224588|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820488224593|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488224594|0": {
+    "verdict": "reject",
+    "reason": "81/125 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|820488224597|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820488844981|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820488999417|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489014173|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489018238|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489089457|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|820489096509|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489098751|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489111475|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489116771|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489119703|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|820489122452|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489125617|0": {
+    "verdict": "reject",
+    "reason": "title says wrestling, not tennis",
+    "judge": 3
+  },
+  "v1|820489130767|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489136101|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489147527|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489153430|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489159982|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|820489169420|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|820489171543|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|820489398057|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|820489549479|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549481|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549482|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549483|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820489549484|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549485|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549486|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549487|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549488|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549490|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489549491|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489565775|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489565776|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489565777|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|820489565778|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489565779|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489565780|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489565781|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489565782|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|820489616870|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
   "v1|840000386396|0": {
@@ -918774,6 +922169,206 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|840224749239|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840224760308|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840224767062|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840224777665|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840224846198|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840225090340|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840225105186|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840225165481|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|840225555111|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840225781421|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840225899595|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840225906624|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840225913108|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840225916673|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226051451|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|840226211073|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226214678|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226216948|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226218334|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226219958|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226220692|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226220726|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840226220770|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226220878|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226220903|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226220994|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840226221361|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226221425|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226221475|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226221608|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|840226221744|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226241762|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226319088|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226358605|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226359328|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|840226359660|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226362795|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|840226388430|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|840226478875|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|840226512783|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
   "v1|860000478115|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -947010,6 +950605,136 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|860237857541|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|860237857959|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|860237863406|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|860237921108|0": {
+    "verdict": "reject",
+    "reason": "111/199 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|860238133769|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860238629289|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|860238752372|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|860238905799|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860238931914|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239084985|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239185854|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|860239186503|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239189191|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239223534|0": {
+    "verdict": "reject",
+    "reason": "3/10 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|860239240792|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|860239279600|0": {
+    "verdict": "reject",
+    "reason": "2/99 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|860239301499|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|860239307598|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239311660|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239321801|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239365492|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239380992|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|860239400369|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239418958|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|860239436913|0": {
+    "verdict": "reject",
+    "reason": "267/299 is neither the first nor the last of its run",
+    "judge": 3
+  },
+  "v1|860239438080|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
   "v1|880000067132|0": {
     "verdict": "reject",
     "reason": "2/25 is neither the first nor the last of its run",
@@ -962849,6 +966574,12 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|880210689299|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|880211946638|0": "match",
   "v1|8805556762|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -987837,6 +991568,17 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|900173686372|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|900174279242|0": "match",
+  "v1|900175284603|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|920000239762|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -1004848,6 +1008590,106 @@
     "judge": 3
   },
   "v1|920260573300|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|920260837624|0": {
+    "verdict": "reject",
+    "reason": "title says wrestling, not tennis",
+    "judge": 3
+  },
+  "v1|920260845789|0": {
+    "verdict": "reject",
+    "reason": "title says wrestling, not tennis",
+    "judge": 3
+  },
+  "v1|920260851602|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920260865177|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920260886406|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920260902494|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920260929240|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920261408769|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|920262474454|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920262537481|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920262557235|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|920262717709|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920262718777|0": {
+    "verdict": "reject",
+    "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|920262728164|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|920262738228|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|920262761033|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|920262793052|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|920262794961|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|920262796069|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|920262797777|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
@@ -1031914,6 +1035756,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|940169872492|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|940169886470|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
@@ -1032706,6 +1036553,66 @@
   "v1|940172580077|0": {
     "verdict": "reject",
     "reason": "title says UFC, not tennis",
+    "judge": 3
+  },
+  "v1|940172597739|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|940173674498|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940173674510|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940173674543|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940173674547|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940173674568|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940173674576|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940173674648|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940173858618|0": {
+    "verdict": "reject",
+    "reason": "set/title doesn't confirm ['topps chrome', 'graphite', 'royalty', 'topps now']",
+    "judge": 3
+  },
+  "v1|940173880379|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|940174030092|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|940174036845|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
     "judge": 3
   },
   "v1|960000931250|0": {
@@ -1091776,7 +1095683,17 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|960316832923|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|960316832924|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|960316832925|0": {
     "verdict": "reject",
     "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
@@ -1091821,9 +1095738,19 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|960316832970|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
   "v1|960316832971|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|960316832973|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
     "judge": 3
   },
   "v1|960316832974|0": {
@@ -1091911,6 +1095838,11 @@
     "reason": "title carries no sign of a serial number",
     "judge": 3
   },
+  "v1|960316903994|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
   "v1|960316907333|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -1091961,6 +1095893,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|960316907352|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|960316907353|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -1091977,6 +1095914,16 @@
     "judge": 3
   },
   "v1|960316907356|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960316907358|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960316907360|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -1092041,6 +1095988,11 @@
     "reason": "title says WWE, not tennis",
     "judge": 3
   },
+  "v1|960316907417|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
   "v1|960316907420|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
@@ -1092052,6 +1096004,11 @@
     "judge": 3
   },
   "v1|960316907423|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960316907425|0": {
     "verdict": "reject",
     "reason": "title says WWE, not tennis",
     "judge": 3
@@ -1092083,6 +1096040,71 @@
   },
   "v1|960316998442|0": "match",
   "v1|960317031321|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|960317747445|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960318207200|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960318207213|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960318207222|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960318207226|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960318207252|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960319347809|0": {
+    "verdict": "reject",
+    "reason": "no serial number (N/M) in the title or specifics",
+    "judge": 3
+  },
+  "v1|960319818454|0": {
+    "verdict": "reject",
+    "reason": "title carries no sign of a serial number",
+    "judge": 3
+  },
+  "v1|960319821739|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960319873036|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960319890452|0": {
+    "verdict": "reject",
+    "reason": "title says WWE, not tennis",
+    "judge": 3
+  },
+  "v1|960320032393|0": {
+    "verdict": "reject",
+    "reason": "listing says Basketball, not tennis",
+    "judge": 3
+  },
+  "v1|960320123601|0": {
     "verdict": "reject",
     "reason": "title carries no sign of a serial number",
     "judge": 3
